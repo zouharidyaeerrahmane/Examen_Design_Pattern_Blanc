@@ -1,9 +1,5 @@
 # Conception et implémentation d'un réseau de neurones artificiels
 
-**Université Hassan II de Casablanca — ENSET Mohammedia**<br>
-**Filière :** GLSID · **Module :** Design Patterns<br>
-**Réalisé par :** à compléter · **Encadré par :** à compléter<br>
-**Année universitaire :** à compléter
 
 ## 1. Introduction
 
