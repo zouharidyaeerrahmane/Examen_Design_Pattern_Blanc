@@ -63,6 +63,10 @@ public final class NeuralNetwork {
         return state;
     }
 
+    public List<Layer> getLayers() {
+        return List.copyOf(layers);
+    }
+
     public void subscribe(NetworkObserver observer) {
         observers.add(Objects.requireNonNull(observer, "observer"));
     }
@@ -104,7 +108,7 @@ public final class NeuralNetwork {
             double after = meanSquaredError(inputs, expected);
             System.out.printf("[Training] %d exemples ; %d epochs ; taux %.1f%n",
                     data.size(), EPOCHS, LEARNING_RATE);
-            System.out.printf("[Training] MSE avant = %.6f ; apres = %.6f%n", before, after);
+            System.out.printf("[Training] MSE avant = %.6e ; apres = %.6e%n", before, after);
             changeState(new TrainedState());
         } catch (RuntimeException exception) {
             for (int j = 0; j < outputSize; j++) {
