@@ -32,7 +32,8 @@ Le diagramme initial est conservé sans refonte de sa conception.
 
 `Application`, prévue par le diagramme, délègue à `Main`, qui enchaîne les
 scénarios sans menu, sans `Scanner` et sans saisie.
-(docs/captures/intellij/diagramme_classes_final.png)
+
+![diagramme_classes_final](docs/captures/intellij/diagramme_classes_final.png)
 
 ## 3. Question 2 — Implémentation
 
